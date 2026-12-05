@@ -4,16 +4,100 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>我的个人主页</title>
+    <style>
+        *{
+            margin :0;
+            padding:0;
+            box-sizing:border-box;
+
+        }
+        body{
+            font-family: "微软雅黑"，sans-serif;
+            background-color: #f4f4f4;
+            padding: 30px;
+        }
+        .container{
+            max-width: 700px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 12px;
+        }
+        .block{
+            margin-bottom: 24px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid#eee;
+        }
+        .avatar{
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        h2{
+            margin: 10px 0 8px;
+            color: #222;
+        }
+        .intro{
+            color: #555;
+            font-size: 16px;
+        }
+        .skill-list,.project-list{
+            list-style: none;
+            nargin-top: 10px;
+        }
+        .skill-list li{
+                display: inline-block;
+                background: #e8f4ff;
+                padding: 6px 12px;
+                border-radius: 20px;
+                margin: 4px;
+            }
+        .project-list{
+                padding: 8px 0;
+            }
+        .status{
+                color: #2980b9;
+                font-size: 14px;
+            }
+        .contact{
+                margin-top: 10px;
+                color: #444;
+            }
+    </style>
 </head>
 <body>
-    <header>
-        <h1>欢迎来到我的个人主页</h1>
-    </header>
-    <main>
-        <p>这里以后会放我的作品和介绍</p>
-    </main>
-    <footer>
-        <p>&copy;2026我的个人网站</p>
-    </footer>
+    <div class="container">
+     <div class="block">
+        <img class="avatar" src="avatar.jpg" alt="头像">
+        <h2>袁海蕊</h2>
+     </div>   
+     <div class="block">
+        <p class="intro">数字媒体技术大二学生，持续学习前端，3d交互开发</p>
+     </div>
+     <div class="block">
+        <h3>技能</h3>
+        <ul class="skill-list">
+            <li>HTNL</li>
+            <li>CSS</li>
+            <li>Maya</li>
+            <li>Unity（学习中）</li>
+            <li>Git</li>
+        </ul>
+     </div>
+    <div class="block">
+        <h3>项目</h3>
+         <ul class="project-list">
+             <li class="project-item">校园预约系统 <span class="status">（进行中）</span></li>
+             <li class="project-item">Three.js 3D 展示 <span class="status">（进行中）</span></li>
+             <li class="project-item">Unity 虚拟展厅 <span class="status">（进行中）</span></li>
+          </ul>
+     </div>
+     <div claa="block">
+         <h3>联系方式</h3>
+        <p class="contact">邮箱：<a href=" ">1623369770@qq.com</a ></p >
+        <p class="contact">GitHub：<a href=" " target="_blank">github.com/hryuan</a ></p > 
+     </div>
+    </div>
 </body>
 </html>
